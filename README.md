@@ -17,9 +17,8 @@ contributing to **Superannuation**, and weighing up buying a home.
 ## Quick start
 
 ```bash
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
-.venv/bin/streamlit run app.py
+uv sync
+uv run streamlit run app.py
 ```
 
 Then open the URL Streamlit prints (default <http://localhost:8501>). The first
@@ -33,8 +32,8 @@ them. Both `data_cache/` and `profiles/` are git-ignored and stay local.
 Run the offline tests (no network needed):
 
 ```bash
-PYTHONPATH=. .venv/bin/python tests/smoke_test.py     # end-to-end engine
-PYTHONPATH=. .venv/bin/python tests/feature_test.py   # scenario blend, bootstrap, FHSS, Div296, pension
+PYTHONPATH=. uv run python tests/smoke_test.py     # end-to-end engine
+PYTHONPATH=. uv run python tests/feature_test.py   # scenario blend, bootstrap, FHSS, Div296, pension
 ```
 
 ---
